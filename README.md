@@ -5,7 +5,7 @@
 
 
 <h1 align="center">Hi 👋, I'm Mohammed Nadeem R </h1>
-<h3 align="center">Aspiring Software Engineer | Front-End & Data Enthusiast | Project-Driven Learner</h3>
+<h3 align="center">Aspiring Software Engineer | Full-Stack & Data Enthusiast | Project-Driven Learner</h3>
 
 ---
 
