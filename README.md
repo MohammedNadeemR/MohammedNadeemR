@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: js, py, react, nextjs, nodejs, express, mongodb, firebase, tailwind, flask, git">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: java, js, py, react, nextjs, nodejs, express, mongodb, firebase, tailwind, flask, git">
 </p>
 
 <p align="center">

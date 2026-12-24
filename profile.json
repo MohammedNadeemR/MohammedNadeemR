@@ -20,5 +20,5 @@
     {"repo": "passop-password-manager", "description": "Password manager built with React, Express and MongoDB.", "language": "JavaScript", "language_color": "#f1e05a"},
     {"repo": "Generate-a-Blog-with-OpenAI", "description": "Flask app that writes blog posts on any topic using OpenAI.", "language": "Python", "language_color": "#3572A5"}
   ],
-  "tools": ["js", "py", "react", "nextjs", "nodejs", "express", "mongodb", "firebase", "tailwind", "flask", "git"]
+  "tools": ["java", "js", "py", "react", "nextjs", "nodejs", "express", "mongodb", "firebase", "tailwind", "flask", "git"]
 }
