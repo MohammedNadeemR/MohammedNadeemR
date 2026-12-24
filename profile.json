@@ -1,0 +1,24 @@
+{
+  "username": "MohammedNadeemR",
+  "name": "Mohammed Nadeem R",
+  "accent": "#d7ff3c",
+  "roles": ["Full-stack developer", "Backend", "Data Science"],
+  "chips": ["Bengaluru, India", "open to SDE I roles"],
+  "headlines": [
+    "I build full-stack web apps.",
+    "Backend and data science internship experience.",
+    "Web Dev Club Chairman for three years."
+  ],
+  "about": "Computer Science (Data Science) at Garden City University, Bengaluru. I have interned in backend development at ZetPeak and in data science and ML at EduPhoenix Solutions, and mentored 50+ students as Web Dev Club Chairman.",
+  "now": "looking for SDE I, full-stack and backend roles.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/mohammednadeemr", "url": "https://www.linkedin.com/in/mohammednadeemr/"}
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {"repo": "Esportscapstoneproject", "description": "Esports portal with role-based login, tournaments and teams.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "passop-password-manager", "description": "Password manager built with React, Express and MongoDB.", "language": "JavaScript", "language_color": "#f1e05a"},
+    {"repo": "Generate-a-Blog-with-OpenAI", "description": "Flask app that writes blog posts on any topic using OpenAI.", "language": "Python", "language_color": "#3572A5"}
+  ],
+  "tools": ["js", "py", "react", "nextjs", "nodejs", "express", "mongodb", "firebase", "tailwind", "flask", "git"]
+}
