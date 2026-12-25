@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500" role="img" aria-label="Wanderlust: Airbnb-inspired full-stack property listings with maps and reviews">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0d1f2d"/>
+      <stop offset="1" stop-color="#063f3a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf"/>
+      <stop offset="1" stop-color="#a3e635"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="28" fill="url(#bg)"/>
+  <rect x="2" y="2" width="796" height="496" rx="26" fill="none" stroke="#2dd4bf" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="690" cy="90" r="130" fill="#2dd4bf" opacity="0.10"/>
+  <circle cx="690" cy="90" r="72" fill="none" stroke="#2dd4bf" stroke-opacity="0.35"/>
+  <path d="M690 48c-24 0-42 18-42 40 0 30 42 66 42 66s42-36 42-66c0-22-18-40-42-40z" fill="none" stroke="#a3e635" stroke-width="6"/>
+  <circle cx="690" cy="88" r="14" fill="#a3e635"/>
+  <text x="56" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#2dd4bf">FEATURED · LIVE</text>
+  <text x="52" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="76" font-weight="700" fill="#f0fdfa">Wanderlust</text>
+  <rect x="56" y="196" width="150" height="6" rx="3" fill="url(#accent)"/>
+  <text x="56" y="252" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#ccfbf1">Airbnb-inspired property listings</text>
+  <text x="56" y="296" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#94a3b8">Browse stays, create listings, leave reviews</text>
+  <text x="56" y="334" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#94a3b8">and explore every place on an interactive map.</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#99f6e4">
+    <rect x="56" y="386" width="118" height="46" rx="23" fill="#0f766e" fill-opacity="0.35" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <text x="78" y="416">Node.js</text>
+    <rect x="190" y="386" width="118" height="46" rx="23" fill="#0f766e" fill-opacity="0.35" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <text x="212" y="416">Express</text>
+    <rect x="324" y="386" width="132" height="46" rx="23" fill="#0f766e" fill-opacity="0.35" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <text x="342" y="416">MongoDB</text>
+    <rect x="472" y="386" width="82" height="46" rx="23" fill="#0f766e" fill-opacity="0.35" stroke="#2dd4bf" stroke-opacity="0.5"/>
+    <text x="494" y="416">EJS</text>
+  </g>
+</svg>
