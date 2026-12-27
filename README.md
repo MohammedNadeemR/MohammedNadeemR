@@ -27,6 +27,10 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://github.com/MohammedNadeemR/tradetrellis">TradeTrellis</a></strong> — MERN paper-trading simulator with JWT authentication, simulated buy/sell orders and user-specific portfolios. <a href="https://github.com/MohammedNadeemR/tradetrellis">Source code</a>
+</p>
+
+<p align="center">
   <img src="assets/tools.svg" width="100%" alt="Tools I use: java, js, py, react, nextjs, nodejs, express, mongodb, firebase, tailwind, flask, git">
 </p>
 
