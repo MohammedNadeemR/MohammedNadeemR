@@ -15,12 +15,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MohammedNadeemR/Wanderlust"><img src="assets/project-4.svg" width="49%" alt="Wanderlust: Airbnb-inspired full-stack property-listing app with maps and reviews, built with Node.js, Express, MongoDB and EJS."></a>
+  <a href="https://github.com/MohammedNadeemR/Wanderlust"><img src="assets/project-4.svg" width="49%" alt="Wanderlust: Airbnb-inspired full-stack property-listing app with maps and reviews, built with Node.js, Express, MongoDB and EJS.">
+</a>
+  <a href="https://github.com/MohammedNadeemR/tradetrellis"><img src="assets/project-6.svg" width="49%" alt="TradeTrellis: MERN paper-trading simulator with JWT authentication, simulated buy and sell orders and user-specific portfolios."></a>
   <a href="https://github.com/MohammedNadeemR/Esportscapstoneproject"><img src="assets/project-1.svg" width="49%" alt="Esportscapstoneproject: Esports portal with role-based login, tournaments and teams."></a>
   <a href="https://github.com/MohammedNadeemR/passop-password-manager"><img src="assets/project-2.svg" width="49%" alt="passop-password-manager: Password manager built with React, Express and MongoDB."></a>
   <a href="https://github.com/MohammedNadeemR/Generate-a-Blog-with-OpenAI"><img src="assets/project-3.svg" width="49%" alt="Generate-a-Blog-with-OpenAI: Flask app that writes blog posts on any topic using OpenAI."></a>
   <a href="https://github.com/MohammedNadeemR/jarvis"><img src="assets/project-5.svg" width="49%" alt="Jarvis AI: Python AI voice assistant that listens and responds to voice commands."></a>
-  <a href="https://github.com/MohammedNadeemR/tradetrellis"><img src="assets/project-6.svg" width="49%" alt="TradeTrellis: MERN paper-trading simulator with JWT authentication, simulated buy and sell orders and user-specific portfolios."></a>
 </p>
 
 <p align="center">
