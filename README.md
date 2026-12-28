@@ -25,6 +25,11 @@
 </p>
 
 <p align="center">
+  <strong><a href="https://nadeem-dev-showcase.lovable.app/">Nadeem Dev Showcase</a></strong> — A live showcase of my development work and portfolio projects.
+  <a href="https://nadeem-dev-showcase.lovable.app/"><strong>Visit website</strong></a>
+</p>
+
+<p align="center">
   <strong><a href="https://github.com/MohammedNadeemR/tradetrellis">TradeTrellis</a></strong> — MERN paper-trading simulator with JWT authentication, simulated buy/sell orders and user-specific portfolios. <a href="https://tradetrellis.onrender.com"><strong>Live demo</strong></a> · <a href="https://github.com/MohammedNadeemR/tradetrellis">Source code</a> </p>  <p align="center">   <strong><a href="https://github.com/MohammedNadeemR/Wanderlust">Wanderlust</a></strong> — Airbnb-inspired full-stack app built with Node.js, Express, MongoDB and EJS. Browse vacation rentals, create listings, leave reviews and explore stays on an interactive map. <a href="https://wanderlust-9nzl.onrender.com/listings"><strong>Live demo</strong></a> · <a href="https://github.com/MohammedNadeemR/Wanderlust">Source code</a>
 </p>
 
